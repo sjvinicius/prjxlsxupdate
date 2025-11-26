@@ -1,0 +1,16 @@
+{
+    "TransportationOrder": {
+        "A": {
+            "prefixo": "123321456654",
+            "posicao": "depois",
+            "replace_de": "",
+            "replace_para": ""
+        },
+        "B": {
+            "prefixo": "A",
+            "posicao": "antes",
+            "replace_de": "",
+            "replace_para": ""
+        }
+    }
+}
